@@ -2,7 +2,7 @@
 
 | **Name:** | Vigneshwar E| **Reg. No.:** |26014344 |
 |---|---|---|---|
-| **Date:** | 19-11-2026| **Batch / Section:** | 26ODJ084|
+| **Date:** | 4-12-2026| **Batch / Section:** | 26ODJ084|
 
 ---
 
@@ -47,6 +47,7 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
+<img width="567" height="390" alt="{8B74FB61-221B-437B-9511-3E6D929C5FBE}" src="https://github.com/user-attachments/assets/c4ad1278-037b-4e02-b29f-a083bca4bc5d" />
 
 
 
@@ -54,19 +55,19 @@ To control the status of the given lamp by using two-way switches.
 
 ### Tabulation 1: Truth table – direct connection
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 | OFF | OFF | ON |
+| 2 | OFF | ON | OFF |
+| 3 | ON | OFF | OFF |
+| 4 | ON | ON | ON |
 
 ## B. CROSS CONNECTION
 
 ### Circuit diagram
 
+<img width="533" height="366" alt="{0BC4AABD-BD4A-40B1-B214-915365777658}" src="https://github.com/user-attachments/assets/dc850be1-d53c-4289-b22c-b7c3dbeb521c" />
 
 
 
@@ -74,14 +75,13 @@ To control the status of the given lamp by using two-way switches.
 
 ### Tabulation 2: Truth table – cross connection
 
-*Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 | OFF | OFF | OFF |
+| 2 | OFF | ON | ON |
+| 3 | ON | OFF | ON |
+| 4 | ON | ON | OFF |
 
 ## SIMULATION USING PROTEUS
 
